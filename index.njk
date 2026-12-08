@@ -1,0 +1,45 @@
+---
+layout: layout.njk
+title: Dashboard
+eleventyNavigation:
+  key: Dashboard
+  order: 1
+---
+
+{% set cityId = "berlin" %}
+{% set cityName = "Berlin" %}
+{% set cityIcon = "fa-cloud" %}
+{% set cityWeather = "Overcast" %}
+{% set cityTemp = 6 %}
+{% set cityWind = 18 %}
+{% set cityPath = "/berlin" %}
+{% include "city-card-component.njk" %}
+
+{% set cityId = "dublin" %}
+{% set cityName = "Dublin" %}
+{% set cityIcon = "fa-cloud-rain" %}
+{% set cityWeather = "Rain" %}
+{% set cityTemp = 9 %}
+{% set cityWind = 32 %}
+{% set cityPath = "/dublin" %}
+{% include "city-card-component.njk" %}
+
+{% set cityId = "rome" %}
+{% set cityName = "Rome" %}
+{% set cityIcon = "fa-sun" %}
+{% set cityWeather = "Sunny" %}
+{% set cityTemp = 16 %}
+{% set cityWind = 9 %}
+{% set cityPath = "/rome" %}
+{% include "city-card-component.njk" %}
+
+{% set cityId = "oslo" %}
+{% set cityName = "Oslo" %}
+{% set cityIcon = "fa-snowflake" %}
+{% set cityWeather = "Snow" %}
+{% set cityTemp = -2 %}
+{% set cityWind = 14 %}
+{% set cityPath = "/oslo" %}
+{% include "city-card-component.njk" %}
+
+<script src="/js/dashboard.js"></script>

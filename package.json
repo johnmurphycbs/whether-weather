@@ -1,0 +1,14 @@
+{
+  "name": "whether-weather",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "(Whether) Weather - Web Development 1, Assignment 2",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy-navigation": "^1.0.0"
+  }
+}

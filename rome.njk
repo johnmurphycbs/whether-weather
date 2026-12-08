@@ -1,0 +1,44 @@
+---
+layout: layout.njk
+title: Rome
+cityName: Rome
+cityIcon: fa-sun
+cityWeather: Sunny
+cityTemp: 16
+cityWind: 9
+nowTime: "14:00"
+nowIcon: fa-sun
+nowTemp: 15
+nowWind: 7
+eleventyNavigation:
+  key: Rome
+  order: 4
+---
+
+{% include "today-component.njk" %}
+
+<div class="column is-8">
+  <div class="box">
+    <p class="is-size-4">Next 7 days</p>
+    <table class="table is-fullwidth is-striped">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Weather</th>
+          <th>Max temp</th>
+          <th>Max wind</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr><td>Monday</td><td><i class="fa-solid fa-sun"></i> Sunny</td><td>16 &deg;C</td><td>9 km/h</td></tr>
+          <tr><td>Tuesday</td><td><i class="fa-solid fa-sun"></i> Sunny</td><td>17 &deg;C</td><td>11 km/h</td></tr>
+          <tr><td>Wednesday</td><td><i class="fa-solid fa-cloud-sun"></i> Sunny spells</td><td>15 &deg;C</td><td>14 km/h</td></tr>
+          <tr><td>Thursday</td><td><i class="fa-solid fa-cloud-showers-heavy"></i> Heavy showers</td><td>13 &deg;C</td><td>20 km/h</td></tr>
+          <tr><td>Friday</td><td><i class="fa-solid fa-cloud"></i> Overcast</td><td>14 &deg;C</td><td>12 km/h</td></tr>
+          <tr><td>Saturday</td><td><i class="fa-solid fa-sun"></i> Sunny</td><td>18 &deg;C</td><td>6 km/h</td></tr>
+          <tr><td>Sunday</td><td><i class="fa-solid fa-cloud-sun"></i> Sunny spells</td><td>17 &deg;C</td><td>10 km/h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <a href="/" class="button is-info">Back to dashboard</a>
+</div>

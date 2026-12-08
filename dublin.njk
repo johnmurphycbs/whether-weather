@@ -1,0 +1,44 @@
+---
+layout: layout.njk
+title: Dublin
+cityName: Dublin
+cityIcon: fa-cloud-rain
+cityWeather: Rain
+cityTemp: 9
+cityWind: 32
+nowTime: "14:00"
+nowIcon: fa-cloud-rain
+nowTemp: 8
+nowWind: 28
+eleventyNavigation:
+  key: Dublin
+  order: 3
+---
+
+{% include "today-component.njk" %}
+
+<div class="column is-8">
+  <div class="box">
+    <p class="is-size-4">Next 7 days</p>
+    <table class="table is-fullwidth is-striped">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Weather</th>
+          <th>Max temp</th>
+          <th>Max wind</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr><td>Monday</td><td><i class="fa-solid fa-cloud-rain"></i> Rain</td><td>9 &deg;C</td><td>32 km/h</td></tr>
+          <tr><td>Tuesday</td><td><i class="fa-solid fa-wind"></i> Windy</td><td>10 &deg;C</td><td>62 km/h</td></tr>
+          <tr><td>Wednesday</td><td><i class="fa-solid fa-cloud-rain"></i> Rain</td><td>8 &deg;C</td><td>35 km/h</td></tr>
+          <tr><td>Thursday</td><td><i class="fa-solid fa-cloud"></i> Overcast</td><td>9 &deg;C</td><td>20 km/h</td></tr>
+          <tr><td>Friday</td><td><i class="fa-solid fa-cloud-sun"></i> Sunny spells</td><td>11 &deg;C</td><td>16 km/h</td></tr>
+          <tr><td>Saturday</td><td><i class="fa-solid fa-cloud-bolt"></i> Thunder</td><td>10 &deg;C</td><td>44 km/h</td></tr>
+          <tr><td>Sunday</td><td><i class="fa-solid fa-cloud"></i> Overcast</td><td>8 &deg;C</td><td>24 km/h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <a href="/" class="button is-info">Back to dashboard</a>
+</div>

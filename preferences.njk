@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+title: Preferences
+eleventyNavigation:
+  key: Preferences
+  order: 7
+---
+
+<div class="column is-6 is-offset-3">
+  <div class="box">
+    <p class="is-size-4">Favourite cities</p>
+    <label class="checkbox"><input type="checkbox" id="berlin"> Berlin</label><br>
+    <label class="checkbox"><input type="checkbox" id="dublin"> Dublin</label><br>
+    <label class="checkbox"><input type="checkbox" id="rome"> Rome</label><br>
+    <label class="checkbox"><input type="checkbox" id="oslo"> Oslo</label><br><br>
+    <button class="button is-info" id="save">Save</button>
+    <p id="message"></p>
+  </div>
+</div>
+
+<script src="/js/preferences.js"></script>
