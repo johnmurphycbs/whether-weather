@@ -1,0 +1,19 @@
+<div class="column is-3">
+  <section class="card has-text-centered" id="{{cityId}}">
+    <header class="card-header">
+      <p class="card-header-title is-size-4 is-centered">
+        {{cityName}}
+      </p>
+    </header>
+    <div class="card-content">
+      <p class="is-size-1 has-text-info"><i class="fa-solid {{cityIcon}}"></i></p>
+      <p class="is-size-5">Today: {{cityWeather}}</p>
+      <p>Max temp: {{cityTemp}} &deg;C</p>
+      <p>Max wind: {{cityWind}} km/h</p>
+      <p class="favourite has-text-warning-dark has-text-weight-bold"></p>
+    </div>
+    <footer class="card-footer">
+      <a href="{{cityPath}}" class="card-footer-item button has-background-grey-lighter">Open</a>
+    </footer>
+  </section>
+</div>

@@ -1,0 +1,44 @@
+---
+layout: layout.njk
+title: Berlin
+cityName: Berlin
+cityIcon: fa-cloud
+cityWeather: Overcast
+cityTemp: 6
+cityWind: 18
+nowTime: "14:00"
+nowIcon: fa-cloud
+nowTemp: 5
+nowWind: 15
+eleventyNavigation:
+  key: Berlin
+  order: 2
+---
+
+{% include "today-component.njk" %}
+
+<div class="column is-8">
+  <div class="box">
+    <p class="is-size-4">Next 7 days</p>
+    <table class="table is-fullwidth is-striped">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Weather</th>
+          <th>Max temp</th>
+          <th>Max wind</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr><td>Monday</td><td><i class="fa-solid fa-cloud"></i> Overcast</td><td>6 &deg;C</td><td>18 km/h</td></tr>
+          <tr><td>Tuesday</td><td><i class="fa-solid fa-cloud-rain"></i> Rain</td><td>5 &deg;C</td><td>24 km/h</td></tr>
+          <tr><td>Wednesday</td><td><i class="fa-solid fa-snowflake"></i> Snow</td><td>1 &deg;C</td><td>12 km/h</td></tr>
+          <tr><td>Thursday</td><td><i class="fa-solid fa-cloud-sun"></i> Sunny spells</td><td>3 &deg;C</td><td>10 km/h</td></tr>
+          <tr><td>Friday</td><td><i class="fa-solid fa-sun"></i> Sunny</td><td>7 &deg;C</td><td>8 km/h</td></tr>
+          <tr><td>Saturday</td><td><i class="fa-solid fa-cloud"></i> Overcast</td><td>6 &deg;C</td><td>14 km/h</td></tr>
+          <tr><td>Sunday</td><td><i class="fa-solid fa-cloud-rain"></i> Rain</td><td>5 &deg;C</td><td>26 km/h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <a href="/" class="button is-info">Back to dashboard</a>
+</div>
